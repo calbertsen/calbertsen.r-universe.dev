@@ -40,6 +40,11 @@
     "url":"https://github.com/fishfollower/SAM",
     "subdir":"stockassessment",
      "branch":"F_TAC"
-  }
+  },
+    {
+    "package":"RTMBconvenience",
+    "url":"https://github.com/calbertsen/RTMBconvenience",
+    "subdir":"RTMBconvenience"
+  },
 
 ]
